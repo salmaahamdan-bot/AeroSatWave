@@ -1,0 +1,11 @@
+[theme]
+base = "dark"
+primaryColor = "#4aa3ff"
+backgroundColor = "#070d1c"
+secondaryBackgroundColor = "#101a30"
+textColor = "#ffffff"
+
+[theme.sidebar]
+backgroundColor = "#0b2a5b"
+secondaryBackgroundColor = "#0d1b3a"
+textColor = "#ffffff"
